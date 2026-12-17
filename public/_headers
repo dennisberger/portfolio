@@ -1,0 +1,4 @@
+# Email-signature images: sent mail points at these forever, so the names are
+# versioned (scripts/build-email-signature.mjs) and each file never changes.
+/sig/*
+  Cache-Control: public, max-age=31536000, immutable
