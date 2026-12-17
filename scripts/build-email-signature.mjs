@@ -97,7 +97,7 @@ const styleBlock = /<style>[\s\S]*?<\/style>/;
 const rule = scheme => html.match(new RegExp(`@media \\(prefers-color-scheme: ${scheme}\\) \\{[\\s\\S]*?\\n\\}`))[0];
 // Scoped to its own pane: a <style> in the page applies to every pane.
 const forced = (scheme, cls) =>
-  `<div class="${cls}">${html.replace(styleBlock, `<style>${rule(scheme).replace(/^@media [^{]*\{/, '@media all {').replaceAll('  .db-sig ', `  .${cls} .db-sig `)}</style>`)}</div>`;
+  `<div class="${cls}">${html.replace(styleBlock, `<style>${rule(scheme).replace(/^@media [^{]*\{/, '@media all {').replaceAll('.db-sig ', `.${cls} .db-sig `)}</style>`)}</div>`;
 const plain = html.replace(styleBlock, '');
 const pane = (caption, bg, body) =>
   `<figure><figcaption>${caption}</figcaption><div class="mail" style="background:${bg};color:${bg === '#fff' ? '#1d1d1f' : '#f5f5f7'}">${body}</div></figure>`;
