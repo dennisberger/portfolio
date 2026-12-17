@@ -30,7 +30,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const VERSION = 'v1';
-const PNG_WIDTH = 640; // shown at 320 CSS px, so 2x
+const PNG_WIDTH = 640; // shown at 214 CSS px (signature.html), so 3x
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SRC_OUT = resolve(root, 'docs', 'email-signature');

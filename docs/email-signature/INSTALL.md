@@ -8,7 +8,7 @@ signature, for Apple Mail (Mac, iPhone) and Bulwark webmail.
 | `signature.html` | The signature. Paste/install this. Images are remote, from `https://dennisberger.me/sig/`. |
 | `signature-{pink,black,white}.svg` | Masters for the three PNGs (generated, don't hand-edit). |
 | `preview.html` | Local preview: clients that report light/dark vs everyone else, each in light and dark. |
-| `../../public/sig/dennis-berger-{pink,black,white}-v1.png` | What recipients load. 640×170, shown at 320×85. |
+| `../../public/sig/dennis-berger-{pink,black,white}-v1.png` | What recipients load. 640×170, shown at 214×57 (3x, sharp on Retina). |
 | `../../scripts/build-email-signature.mjs` | Rebuilds the SVGs, PNGs and preview from `public/favicon.svg` + `Nav.astro`. |
 
 ## How it behaves
