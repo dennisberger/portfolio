@@ -26,6 +26,10 @@ Three images, one shown at a time:
   Apple Mail on Mac and iPhone, likely Bulwark and some Outlook versions.
 - Outlook for Windows never sees black or white (they sit in an
   `<!--[if !mso]>` block).
+- Links are `#f2008a`: about 4.1:1 on white and on Apple Mail's dark
+  background, the best any pink manages on both (no colour reaches 4.5:1 on
+  both). Apple Mail's compose window ignores the dark-mode link rule, so this
+  is the colour most readers see in either mode.
 - Name and links are live text; the images have alt text and link to
   dennisberger.me.
 
